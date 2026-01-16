@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ern-static-demo/static/css/main.e6c13ad2.css",
+    "main.js": "/ern-static-demo/static/js/main.668c2292.js",
+    "static/js/453.8867b27a.chunk.js": "/ern-static-demo/static/js/453.8867b27a.chunk.js",
+    "index.html": "/ern-static-demo/index.html",
+    "main.e6c13ad2.css.map": "/ern-static-demo/static/css/main.e6c13ad2.css.map",
+    "main.668c2292.js.map": "/ern-static-demo/static/js/main.668c2292.js.map",
+    "453.8867b27a.chunk.js.map": "/ern-static-demo/static/js/453.8867b27a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.668c2292.js"
+  ]
+}
